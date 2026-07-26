@@ -1,4 +1,4 @@
-##🏥 Hospital Emergency Room Dashboard — Excel
+## 🏥 Hospital Emergency Room Dashboard — Excel
 ## 📌 Project Overview
 
 This project is an interactive Hospital Emergency Room Dashboard developed in Microsoft Excel to analyse emergency room operations, patient demographics, admission patterns, waiting times, and departmental performance.
